@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>Mark Dens Nino | Personal Portfolio</title>
+
+    <script>
+        (function () {
+            var themeKey = "portfolio-theme";
+            var viewKey = "portfolio-view";
+            var savedTheme = localStorage.getItem(themeKey);
+            var savedView = localStorage.getItem(viewKey);
+            var theme = savedTheme === "light" || savedTheme === "dark"
+                ? savedTheme
+                : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+            var view = savedView === "sidebar" || savedView === "navbar"
+                ? savedView
+                : "navbar";
+
+            document.documentElement.dataset.theme = theme;
+            document.documentElement.dataset.view = view;
+        }());
+    </script>
+
+    <link rel="stylesheet" href="css.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header" id="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#home" aria-label="Mark Dens Nino, home">Mark Dens Nino</a>
+
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">
+                <span class="menu-icon" aria-hidden="true"></span>
+                <span class="sr-only">Toggle navigation</span>
+            </button>
+
+            <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow">IT Student &amp; Aspiring Web Developer</p>
+                <h1>Hello, I'm <span>Mark Dens Nino</span></h1>
+                <p class="hero-description">
+                    I am an Information Technology student passionate about web development,
+                    programming, database systems, graphic design, and learning new technologies.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#about">About Me</a>
+                    <a class="button button-secondary" href="#contact">Contact Me</a>
+                    <button class="button button-secondary" id="download-resume" type="button">
+                        Download R&eacute;sum&eacute;
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="em.png" alt="Profile photo of Mark Dens Nino">
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="section-heading">
+                <p class="section-label">About</p>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-copy">
+                <p>
+                    I am an Information Technology student interested in developing practical
+                    and creative technology solutions. I enjoy learning about programming,
+                    web development, databases, graphic design, and other areas of Information Technology.
+                </p>
+                <p>
+                    I am continuously improving my technical and creative skills through
+                    academic projects, personal projects, and hands-on experience. My goal
+                    is to use technology to create useful, accessible, and innovative digital solutions.
+                </p>
+            </div>
+
+            <dl class="about-details">
+                <div>
+                    <dt>Name</dt>
+                    <dd>Mark Dens Nino</dd>
+                </div>
+                <div>
+                    <dt>Profession</dt>
+                    <dd>IT Student</dd>
+                </div>
+                <div>
+                    <dt>Field</dt>
+                    <dd>Information Technology</dd>
+                </div>
+                <div>
+                    <dt>Location</dt>
+                    <dd>Davao del Sur, Philippines</dd>
+                </div>
+            </dl>
+        </section>
+
+        <section id="skills">
+            <div class="section-heading">
+                <p class="section-label">Skills</p>
+                <h2>Skills &amp; Interests</h2>
+            </div>
+            <p class="section-intro">
+                Technologies and areas I am interested in and continue to develop.
+            </p>
+
+            <div class="skill-groups">
+                <div class="skill-group">
+                    <h3>Development</h3>
+                    <ul>
+                        <li><span class="skill-mark mark-web" aria-hidden="true">&lt;/&gt;</span>Web Development</li>
+                        <li><span class="skill-mark mark-html" aria-hidden="true">5</span>HTML</li>
+                        <li><span class="skill-mark mark-css" aria-hidden="true">3</span>CSS</li>
+                        <li><span class="skill-mark mark-js" aria-hidden="true">JS</span>JavaScript</li>
+                        <li><span class="skill-mark mark-php" aria-hidden="true">php</span>PHP</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Database</h3>
+                    <ul>
+                        <li><span class="skill-mark mark-db" aria-hidden="true">DB</span>Database Management</li>
+                        <li><span class="skill-mark mark-mysql" aria-hidden="true">My</span>MySQL</li>
+                        <li><span class="skill-mark mark-sql" aria-hidden="true">SQL</span>Database Systems</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Design</h3>
+                    <ul>
+                        <li><span class="skill-mark mark-design" aria-hidden="true">GD</span>Graphic Design</li>
+                        <li><span class="skill-mark mark-photoshop" aria-hidden="true">Ps</span>Adobe Photoshop</li>
+                        <li><span class="skill-mark mark-illustrator" aria-hidden="true">Ai</span>Adobe Illustrator</li>
+                        <li><span class="skill-mark mark-canva" aria-hidden="true">C</span>Canva</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Other</h3>
+                    <ul>
+                        <li><span class="skill-mark mark-systems" aria-hidden="true">IS</span>Information Systems</li>
+                        <li><span class="skill-mark mark-research" aria-hidden="true">R&amp;D</span>Research &amp; Development</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <div class="section-heading">
+                <p class="section-label">Education</p>
+                <h2>Education &amp; Academic Background</h2>
+            </div>
+
+            <div class="education-table" role="region" aria-label="Education history" tabindex="0">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Program / School</th>
+                            <th scope="col">Field</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Davao del Sur State College</td>
+                            <td>Information Technology</td>
+                            <td>Currently Studying</td>
+                        </tr>
+                        <tr>
+                            <td>Davao del Sur School of Fisheries</td>
+                            <td>ICT / Technical Vocational and Livelihood</td>
+                            <td>Senior High School Graduate</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="section-heading">
+                <p class="section-label">Projects</p>
+                <h2>Featured Projects</h2>
+            </div>
+
+            <div class="projects">
+                <article class="project-card">
+                    <img class="project-image" src="mapp.jfif"
+                        alt="FishCageMap GIS monitoring dashboard showing fish cage locations">
+                    <div class="project-content">
+                        <h3>FishCageMap</h3>
+                        <p>
+                            A GIS-based monitoring dashboard for viewing and managing fish cage locations.
+                            It displays registered and detected cages on an interactive map, along with
+                            owner details, location coordinates, cage type, fish species, registration
+                            status, and the latest inspection date.
+                        </p>
+                        <ul class="project-features">
+                            <li>Search and filter fish cages by ID, owner, and barangay</li>
+                            <li>Map layers for registered and detected cage locations</li>
+                            <li>Cage status legend and selected-location information</li>
+                        </ul>
+                        <p class="project-meta"><strong>Technologies:</strong> JavaScript, GIS Mapping, OpenStreetMap</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="section-heading">
+                <p class="section-label">Contact</p>
+                <h2>Contact Me</h2>
+            </div>
+            <p class="section-intro">
+                If you would like to get in touch with me, please complete the form below.
+            </p>
+
+            <!-- Replace YOUR_FORMSPREE_FORM_ID with the form ID from Formspree. -->
+            <form action="https://formspree.io/f/YOUR_FORMSPREE_FORM_ID" method="POST">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Enter your subject">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+
+                <button class="button button-primary" type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <h2>Mark Dens Nino</h2>
+        <p>IT Student | Aspiring Web Developer | Technology Enthusiast</p>
+        <p>&copy; 2026 Mark Dens Nino. All Rights Reserved.</p>
+        <p>Created using HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <button class="settings-button" id="settings-button" type="button"
+            aria-label="Open settings" aria-expanded="false" aria-controls="settings-panel">
+        <span aria-hidden="true">&#9881;</span>
+    </button>
+
+    <aside class="settings-panel" id="settings-panel" role="dialog"
+           aria-modal="false" aria-labelledby="settings-title" hidden>
+        <div class="settings-header">
+            <h2 id="settings-title">Settings</h2>
+            <button class="settings-close" id="settings-close" type="button" aria-label="Close settings">&times;</button>
+        </div>
+
+        <fieldset>
+            <legend>Theme</legend>
+            <label>
+                <input type="radio" name="theme" value="light">
+                Light
+            </label>
+            <label>
+                <input type="radio" name="theme" value="dark">
+                Dark
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Default view</legend>
+            <label>
+                <input type="radio" name="view" value="navbar">
+                Navbar
+            </label>
+            <label>
+                <input type="radio" name="view" value="sidebar">
+                Sidebar
+            </label>
+        </fieldset>
+    </aside>
+</body>
+</html>
